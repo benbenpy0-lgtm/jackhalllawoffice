@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jack Hall, Esq. | English Barrister &amp; Digital Asset Law Specialist</title>
+  <meta name="description" content="Jack Hall, Esq. — English Barrister (Lincoln's Inn) and International Specialist in Digital Asset Law, Blockchain Forensics, and Cross-Border Regulation across London, Zurich, Frankfurt, and Brussels." />
+
+  <!-- Google Fonts: Cormorant Garamond (Serif Display) & Plus Jakarta Sans (Clean Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              950: '#070C1D',
+              900: '#0B132B',
+              800: '#1C2541',
+              700: '#273459',
+            },
+            brass: {
+              300: '#E2C78E',
+              400: '#D4B475',
+              500: '#C5A059',
+              600: '#A88440',
+            },
+            alabaster: '#F8F9FA',
+            parchment: '#F1F3F5',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'chambers': '0 20px 50px -15px rgba(11, 19, 43, 0.14)',
+            'gold-glow': '0 0 30px rgba(197, 160, 89, 0.18)',
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-alabaster text-navy-900 font-sans antialiased selection:bg-brass-500 selection:text-navy-900 overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- 1. STICKY NAVIGATION BAR                                              -->
+  <!-- ===================================================================== -->
+  <header id="navbar" class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-brass-500/25 transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand / Monogram -->
+        <a href="#top" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-10 h-10 rounded-lg border border-brass-500/60 bg-navy-800 flex items-center justify-center shadow-gold-glow group-hover:border-brass-400 transition-colors">
+            <span class="font-serif text-xl font-bold tracking-wider text-brass-500">JH</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif text-xl sm:text-2xl font-bold tracking-widest text-white uppercase leading-none">
+              Jack Hall, Esq.
+            </span>
+            <span class="text-[10px] sm:text-xs tracking-[0.2em] text-brass-400 uppercase mt-1 font-medium">
+              Lincoln’s Inn • Barrister-at-Law
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-8" aria-label="Primary Navigation">
+          <a href="#profile" class="text-sm font-medium text-slate-300 hover:text-brass-400 transition-colors">Profile</a>
+          <a href="#practice" class="text-sm font-medium text-slate-300 hover:text-brass-400 transition-colors">Practice Areas</a>
+          <a href="#timeline" class="text-sm font-medium text-slate-300 hover:text-brass-400 transition-colors">Career Timeline</a>
+          <a href="#credentials" class="text-sm font-medium text-slate-300 hover:text-brass-400 transition-colors">Credentials &amp; Service</a>
+          <a href="#inquiries" class="text-sm font-medium text-slate-300 hover:text-brass-400 transition-colors">Contact / Inquiries</a>
+        </nav>
+
+        <!-- Primary CTA + Mobile Menu Trigger -->
+        <div class="flex items-center gap-3">
+          <a href="#inquiries" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-brass-500 hover:bg-brass-400 text-navy-900 font-semibold text-sm tracking-wide transition-all shadow-md hover:shadow-lg">
+            Request Consultation
+          </a>
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="lg:hidden p-2.5 rounded-lg text-slate-200 hover:text-brass-400 hover:bg-navy-800 border border-slate-700/70 focus:outline-none"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+            aria-label="Toggle Navigation Menu"
+          >
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-navy-900 border-t border-brass-500/20 px-4 pt-3 pb-6 space-y-2">
+      <a href="#profile" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-brass-400">Profile</a>
+      <a href="#practice" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-brass-400">Practice Areas</a>
+      <a href="#timeline" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-brass-400">Career Timeline</a>
+      <a href="#credentials" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-brass-400">Credentials &amp; Service</a>
+      <a href="#inquiries" class="mobile-nav-link block px-4 py-3 rounded-lg text-base font-medium text-slate-200 hover:bg-navy-800 hover:text-brass-400">Contact / Inquiries</a>
+      <div class="pt-2">
+        <a href="#inquiries" class="mobile-nav-link block w-full text-center px-5 py-3 rounded-lg bg-brass-500 text-navy-900 font-semibold text-base">
+          Request Consultation
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SECTION                                                       -->
+  <!-- ===================================================================== -->
+  <section id="top" class="relative bg-navy-900 text-white overflow-hidden border-b border-brass-500/20">
+    <!-- Subtle Geometric & Cryptographic Grid Overlay -->
+    <div class="absolute inset-0 opacity-[0.06] pointer-events-none" aria-hidden="true">
+      <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="chambers-grid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#C5A059" stroke-width="0.8" />
+            <circle cx="0" cy="0" r="1.5" fill="#C5A059" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#chambers-grid)" />
+      </svg>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        
+        <!-- Left Column: Authoritative Headline, Credentials & CTAs -->
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-navy-800/90 border border-brass-500/40 text-brass-400 text-xs sm:text-sm font-medium tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-brass-500"></span>
+            <span>Called to the Bar of England &amp; Wales • Honourable Society of Lincoln’s Inn</span>
+          </div>
+
+          <div class="space-y-4">
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white leading-[1.08]">
+              Jack Hall, <span class="text-brass-500 italic font-semibold">Esq.</span>
+            </h1>
+            <p class="font-serif text-xl sm:text-2xl lg:text-[27px] text-slate-200 font-medium leading-snug">
+              English Barrister &amp; International Specialist in Digital Asset Law, Blockchain Forensics, and Cross-Border Regulation
+            </p>
+          </div>
+
+          <!-- Jurisdictions & Credentials Pill Row -->
+          <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-slate-300">
+            <span class="px-3 py-1.5 rounded-lg bg-navy-800 border border-slate-700/80 font-medium text-brass-300">Called to the Bar (Lincoln's Inn)</span>
+            <span class="px-3 py-1.5 rounded-lg bg-navy-800 border border-slate-700/80">London</span>
+            <span class="px-3 py-1.5 rounded-lg bg-navy-800 border border-slate-700/80">Zurich</span>
+            <span class="px-3 py-1.5 rounded-lg bg-navy-800 border border-slate-700/80">Frankfurt</span>
+            <span class="px-3 py-1.5 rounded-lg bg-navy-800 border border-slate-700/80">Brussels</span>
+            <span class="px-3 py-1.5 rounded-lg bg-navy-800 border border-brass-500/40 text-slate-200">Former Captain, Royal Corps of Signals</span>
+          </div>
+
+          <!-- Executive Summary Statement -->
+          <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl font-light">
+            Bridging traditional English common law with technical fluency in cryptographic protocols. For nearly two decades, Mr. Hall has advised sovereign regulators, institutional custodians, fintech founders, and multinational litigation teams on cryptocurrency regulation, decentralized finance disputes, and cross-border digital asset recovery across Europe.
+          </p>
+
+          <!-- Primary CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="#inquiries" class="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-lg bg-brass-500 hover:bg-brass-400 text-navy-900 font-semibold text-base transition-all shadow-lg">
+              <span>Instruct Counsel</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              </svg>
+            </a>
+            <a href="#practice" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-navy-800/80 hover:bg-navy-800 text-white border border-brass-500/40 hover:border-brass-400 font-medium text-base transition-all">
+              <span>Explore Practice Areas</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Dignified Architectural & Cryptographic Crest Card -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-2xl bg-gradient-to-b from-navy-800 to-navy-950 border border-brass-500/40 p-7 sm:p-9 shadow-2xl shadow-gold-glow">
+            <!-- Corner Architectural Accents -->
+            <div class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-brass-500/60 rounded-tl"></div>
+            <div class="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-brass-500/60 rounded-tr"></div>
+            <div class="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2 border-brass-500/60 rounded-bl"></div>
+            <div class="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-brass-500/60 rounded-br"></div>
+
+            <!-- Custom SVG Crest: Classical Legal Pillar + Elliptic Curve / Merkle Node Motif -->
+            <div class="flex flex-col items-center text-center">
+              <div class="w-36 h-36 sm:w-40 sm:h-40 rounded-full bg-navy-900 border border-brass-500/50 flex items-center justify-center shadow-inner mb-6 relative">
+                <svg class="w-28 h-28" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Chambers Monogram Crest">
+                  <!-- Outer & Inner Precision Rings -->
+                  <circle cx="70" cy="70" r="64" stroke="#C5A059" stroke-width="1" stroke-dasharray="3 3" opacity="0.7" />
+                  <circle cx="70" cy="70" r="56" stroke="#C5A059" stroke-width="1.2" />
+                  <!-- Cryptographic Hexagonal Lattice -->
+                  <polygon points="70,18 115,44 115,96 70,122 25,96 25,44" stroke="#C5A059" stroke-width="0.9" opacity="0.45" />
+                  <!-- Classical Pediment & Pillars -->
+                  <path d="M40 48 L70 32 L100 48 Z" stroke="#E2C78E" stroke-width="1.5" fill="rgba(197,160,89,0.08)" />
+                  <line x1="38" y1="51" x2="102" y2="51" stroke="#C5A059" stroke-width="1.5" />
+                  <line x1="38" y1="95" x2="102" y2="95" stroke="#C5A059" stroke-width="1.5" />
+                  <line x1="35" y1="99" x2="105" y2="99" stroke="#C5A059" stroke-width="1.2" />
+                  <!-- Monogram JH -->
+                  <text x="70" y="81" text-anchor="middle" fill="#F8F9FA" font-family="Cormorant Garamond, Georgia, serif" font-size="30" font-weight="700" letter-spacing="3">JH</text>
+                  <!-- Cryptographic Node Points -->
+                  <circle cx="70" cy="18" r="2.8" fill="#C5A059" />
+                  <circle cx="115" cy="44" r="2.8" fill="#C5A059" />
+                  <circle cx="115" cy="96" r="2.8" fill="#C5A059" />
+                  <circle cx="70" cy="122" r="2.8" fill="#C5A059" />
+                  <circle cx="25" cy="96" r="2.8" fill="#C5A059" />
+                  <circle cx="25" cy="44" r="2.8" fill="#C5A059" />
+                </svg>
+              </div>
+
+              <span class="text-xs uppercase tracking-[0.25em] text-brass-400 font-semibold">
+                Chambers &amp; Advisory Dossier
+              </span>
+              <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-white mt-1">
+                Common Law Rigour.<br />Cryptographic Precision.
+              </h2>
+
+              <div class="w-16 h-px bg-brass-500/60 my-5"></div>
+
+              <!-- Key Biographical Facts Grid -->
+              <dl class="w-full grid grid-cols-2 gap-3 text-left text-xs sm:text-sm">
+                <div class="p-3 rounded-xl bg-navy-900/90 border border-slate-800">
+                  <dt class="text-slate-400 uppercase tracking-wider text-[10px]">Call to the Bar</dt>
+                  <dd class="text-white font-semibold mt-0.5">Lincoln’s Inn, London</dd>
+                </div>
+                <div class="p-3 rounded-xl bg-navy-900/90 border border-slate-800">
+                  <dt class="text-slate-400 uppercase tracking-wider text-[10px]">Academic Alma Mater</dt>
+                  <dd class="text-white font-semibold mt-0.5">Trinity College, Cambridge</dd>
+                </div>
+                <div class="p-3 rounded-xl bg-navy-900/90 border border-slate-800">
+                  <dt class="text-slate-400 uppercase tracking-wider text-[10px]">Military Commission</dt>
+                  <dd class="text-white font-semibold mt-0.5">Capt., Royal Signals</dd>
+                </div>
+                <div class="p-3 rounded-xl bg-navy-900/90 border border-slate-800">
+                  <dt class="text-slate-400 uppercase tracking-wider text-[10px]">Working Languages</dt>
+                  <dd class="text-white font-semibold mt-0.5">EN • FR • DE • NL</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. EXECUTIVE PROFILE & SIGNATURE QUOTE BANNER                         -->
+  <!-- ===================================================================== -->
+  <section id="profile" class="py-16 sm:py-24 bg-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Executive Narrative -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start mb-16">
+        <div class="lg:col-span-4">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass-600 block mb-2">
+            I. Executive Profile
+          </span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900 leading-tight">
+            From Oxford &amp; Cambridge to the Forefront of European Digital Finance
+          </h2>
+          <div class="w-16 h-0.5 bg-brass-500 mt-5"></div>
+          <p class="mt-5 text-sm text-slate-600 leading-relaxed">
+            Born in Oxford in 1982, Jack Hall was raised in an environment uniting historical inquiry and engineering discipline—the son of a modern European history lecturer at Somerville College and a North Sea civil engineer.
+          </p>
+        </div>
+
+        <div class="lg:col-span-8 space-y-5 text-slate-700 text-base sm:text-lg leading-relaxed">
+          <p>
+            Educated at <strong>Magdalen College School, Oxford</strong>, where he distinguished himself in mathematics, formal logic, and classical rhetoric, Mr. Hall matriculated at <strong>Trinity College, University of Cambridge</strong> in 2001 to read Jurisprudence. Graduating with <strong>Double First-Class Honours</strong> in 2004, he completed the Bar Vocational Course at the Inns of Court School of Law and was called to the Bar of England and Wales as a member of the <strong>Honourable Society of Lincoln’s Inn</strong>.
+          </p>
+          <p>
+            Prior to full-time commercial practice, he served as a commissioned officer—rising to the rank of <strong>Captain</strong>—in <strong>Her Majesty’s Armed Forces (Royal Corps of Signals)</strong>, commanding encrypted tactical satellite networks and cyber-defense architectures across NATO deployments. That operational command of military-grade public-key infrastructure informed his landmark legal work from 2012 onward, positioning him among Europe’s foremost authorities on digital asset property doctrine, cross-border exchange insolvencies, and harmonized regulatory architecture.
+          </p>
+        </div>
+      </div>
+
+      <!-- Signature Quote Banner -->
+      <div class="relative rounded-2xl bg-navy-900 text-white p-8 sm:p-12 lg:p-14 shadow-chambers border border-brass-500/35 overflow-hidden">
+        <div class="absolute -right-6 -top-8 font-serif text-[160px] leading-none text-brass-500/10 select-none pointer-events-none" aria-hidden="true">
+          &ldquo;
+        </div>
+        <div class="relative max-w-4xl mx-auto text-center space-y-6">
+          <div class="inline-flex items-center gap-2 text-brass-400 text-xs uppercase tracking-[0.25em] font-semibold">
+            <span class="w-8 h-px bg-brass-500/60"></span>
+            <span>Professional Philosophy</span>
+            <span class="w-8 h-px bg-brass-500/60"></span>
+          </div>
+          <blockquote class="font-serif italic text-2xl sm:text-3xl lg:text-[34px] text-white leading-relaxed font-medium">
+            &ldquo;Code may govern the execution of a transaction on a distributed ledger, but law governs the human accountability behind it. Effective counsel in the digital age requires speaking the language of both the cryptographer and the court.&rdquo;
+          </blockquote>
+          <cite class="block not-italic text-sm sm:text-base text-brass-400 font-medium tracking-wide">
+            — Jack Hall, Esq., <span class="text-slate-300 font-normal">Address to the European Digital Finance Forum</span>
+          </cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. CORE PRACTICE AREAS (4 STRUCTURED CARDS)                           -->
+  <!-- ===================================================================== -->
+  <section id="practice" class="py-16 sm:py-24 bg-parchment border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass-600 block mb-2">
+          II. Specialist Practice &amp; Forensics
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-navy-900">
+          Core Practice Areas
+        </h2>
+        <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+          Lead specialist counsel and arbitrator in high-value European disputes defining the legal treatment, custody, and recovery of digital assets.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-7 lg:gap-8">
+        
+        <!-- Practice Card 1 -->
+        <article class="group rounded-2xl bg-white p-7 sm:p-9 border border-slate-200/90 hover:border-brass-500/70 shadow-sm hover:shadow-chambers transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-navy-900 text-brass-400 flex items-center justify-center group-hover:bg-brass-500 group-hover:text-navy-900 transition-colors">
+                <!-- Scale / Property Icon -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m-7-4l3-8 3 8a3 3 0 01-6 0zm11 0l3-8 3 8a3 3 0 01-6 0zM5 7h14" />
+                </svg>
+              </div>
+              <span class="font-serif text-sm font-semibold text-brass-600 tracking-widest uppercase">01 / Property &amp; Equity</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-[26px] font-bold text-navy-900 leading-snug mb-3">
+              Legal Status &amp; Proprietary Remedies for Digital Assets
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+              Successfully argued before English and European courts that cryptocurrencies constitute intangible property capable of being held on trust, frozen via proprietary injunctions, and traced across decentralized protocols.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">Intangible Property Doctrine</span>
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">Proprietary Freezing Injunctions</span>
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">Cross-Chain &amp; Mixer Tracing</span>
+          </div>
+        </article>
+
+        <!-- Practice Card 2 -->
+        <article class="group rounded-2xl bg-white p-7 sm:p-9 border border-slate-200/90 hover:border-brass-500/70 shadow-sm hover:shadow-chambers transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-navy-900 text-brass-400 flex items-center justify-center group-hover:bg-brass-500 group-hover:text-navy-900 transition-colors">
+                <!-- Globe / Forensics Network Icon -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3.6 9h16.8M3.6 15h16.8M12 3a14.5 14.5 0 010 18 14.5 14.5 0 010-18z" />
+                </svg>
+              </div>
+              <span class="font-serif text-sm font-semibold text-brass-600 tracking-widest uppercase">02 / Asset Recovery</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-[26px] font-bold text-navy-900 leading-snug mb-3">
+              Cross-Border Exchange Insolvency &amp; Asset Recovery
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+              Directed multi-jurisdictional recovery teams following major European exchange collapses, coordinating simultaneous freezing orders across London, Amsterdam, Frankfurt, and Zurich alongside blockchain forensic analysts to deanonymize illicit wallet clusters.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">Simultaneous Freezing Orders</span>
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">Wallet Cluster Forensics</span>
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">Exchange Insolvency</span>
+          </div>
+        </article>
+
+        <!-- Practice Card 3 -->
+        <article class="group rounded-2xl bg-white p-7 sm:p-9 border border-slate-200/90 hover:border-brass-500/70 shadow-sm hover:shadow-chambers transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-navy-900 text-brass-400 flex items-center justify-center group-hover:bg-brass-500 group-hover:text-navy-900 transition-colors">
+                <!-- Shield / European Regulatory Architecture Icon -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4v6c0 5.25-3.4 9.74-8 11-4.6-1.26-8-5.75-8-11V7l8-4z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4" />
+                </svg>
+              </div>
+              <span class="font-serif text-sm font-semibold text-brass-600 tracking-widest uppercase">03 / EU &amp; Swiss Regulation</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-[26px] font-bold text-navy-900 leading-snug mb-3">
+              EU MiCA &amp; Pan-European Regulatory Architecture
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+              Advising tier-one European banks, stablecoin issuers, and institutional custodians on compliance with the European Union’s Markets in Crypto-Assets (MiCA) framework, the Travel Rule, and harmonized anti-money-laundering standards across member states.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">EU MiCA Compliance</span>
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">Institutional Custody Licensing</span>
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">Travel Rule &amp; AML</span>
+          </div>
+        </article>
+
+        <!-- Practice Card 4 -->
+        <article class="group rounded-2xl bg-white p-7 sm:p-9 border border-slate-200/90 hover:border-brass-500/70 shadow-sm hover:shadow-chambers transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <div class="w-12 h-12 rounded-xl bg-navy-900 text-brass-400 flex items-center justify-center group-hover:bg-brass-500 group-hover:text-navy-900 transition-colors">
+                <!-- Cryptographic Nodes / Arbitration Icon -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                  <rect x="3" y="3" width="6" height="6" rx="1.5" />
+                  <rect x="15" y="3" width="6" height="6" rx="1.5" />
+                  <rect x="9" y="15" width="6" height="6" rx="1.5" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 6h6M6 9v3a3 3 0 003 3m9-6v3a3 3 0 01-3 3" />
+                </svg>
+              </div>
+              <span class="font-serif text-sm font-semibold text-brass-600 tracking-widest uppercase">04 / DeFi &amp; Arbitration</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-[26px] font-bold text-navy-900 leading-snug mb-3">
+              Smart Contract Arbitration &amp; Decentralized Autonomous Organizations (DAOs)
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">
+              Party-appointed arbitrator and expert witness in high-value disputes involving automated market maker (AMM) exploits, oracle manipulation, and liability allocation within unincorporated developer collectives.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">Party-Appointed Arbitrator</span>
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">AMM &amp; Oracle Disputes</span>
+            <span class="px-2.5 py-1 rounded-md bg-alabaster text-navy-800 text-xs font-medium border border-slate-200">DAO Governance Liability</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. INTERACTIVE CAREER & PAN-EUROPEAN TIMELINE (2005–PRESENT)          -->
+  <!-- ===================================================================== -->
+  <section id="timeline" class="py-16 sm:py-24 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass-400 block mb-2">
+            III. Service &amp; Jurisdictional Chronology
+          </span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white">
+            Career &amp; Pan-European Timeline
+          </h2>
+          <p class="mt-3 text-slate-300 text-base sm:text-lg">
+            Two decades spanning military encrypted communications, the Commercial Bar of England &amp; Wales, and Europe’s principal financial centers.
+          </p>
+        </div>
+
+        <!-- Era Filter Buttons -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Career Eras">
+          <button type="button" data-filter="all" class="timeline-filter-btn active px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-brass-500 text-navy-900 transition-all">
+            All Eras (2005–Present)
+          </button>
+          <button type="button" data-filter="military" class="timeline-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-medium bg-navy-800 text-slate-300 hover:text-white border border-slate-700 transition-all">
+            Armed Forces (2005–2010)
+          </button>
+          <button type="button" data-filter="bar" class="timeline-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-medium bg-navy-800 text-slate-300 hover:text-white border border-slate-700 transition-all">
+            London Bar &amp; Switzerland (2010–2017)
+          </button>
+          <button type="button" data-filter="europe" class="timeline-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-medium bg-navy-800 text-slate-300 hover:text-white border border-slate-700 transition-all">
+            EU Policy &amp; Principal Counsel (2017–Present)
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Era Selector Cards + Detail View -->
+      <div id="timeline-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- 2005–2010 -->
+        <div data-era="military" class="timeline-card rounded-2xl bg-navy-800/90 border border-brass-500/30 p-6 sm:p-7 flex flex-col justify-between hover:border-brass-400 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-md bg-brass-500/15 border border-brass-500/40 text-brass-400 font-mono text-xs font-semibold">
+                2005 – 2010
+              </span>
+              <span class="text-xs text-slate-400 font-medium">UK &amp; NATO Deployments</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white leading-snug">
+              Captain, Royal Corps of Signals
+            </h3>
+            <p class="text-xs uppercase tracking-wider text-brass-400 font-semibold mt-1 mb-4">
+              Her Majesty’s Armed Forces
+            </p>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Sandhurst Sword of Honour nominee for academic and tactical leadership. Commanded tactical communications troops deploying encrypted satellite networks, hardened field data links, and electronic counter-measure protocols across Germany, the Baltic states, and the Balkans alongside NATO allies.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-700/70 text-xs text-slate-400">
+            Focus: Military PKI, Signal Authentication &amp; Cyber-Resilience
+          </div>
+        </div>
+
+        <!-- 2010–2014 -->
+        <div data-era="bar" class="timeline-card rounded-2xl bg-navy-800/90 border border-slate-700/80 p-6 sm:p-7 flex flex-col justify-between hover:border-brass-400 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-md bg-brass-500/15 border border-brass-500/40 text-brass-400 font-mono text-xs font-semibold">
+                2010 – 2014
+              </span>
+              <span class="text-xs text-slate-400 font-medium">London, United Kingdom</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white leading-snug">
+              Commercial &amp; Financial Barrister
+            </h3>
+            <p class="text-xs uppercase tracking-wider text-brass-400 font-semibold mt-1 mb-4">
+              Honourable Society of Lincoln’s Inn
+            </p>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Practised at a prominent London commercial set focusing on banking litigation, international arbitration, and financial crime. Represented international banks in cross-border derivatives disputes, asset-tracing injunctions, and anti-money-laundering (AML) proceedings while initiating foundational research into Bitcoin cryptography in 2012.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-700/70 text-xs text-slate-400">
+            Focus: Banking Litigation, Freezing Injunctions &amp; AML
+          </div>
+        </div>
+
+        <!-- 2014–2017 -->
+        <div data-era="bar" class="timeline-card rounded-2xl bg-navy-800/90 border border-slate-700/80 p-6 sm:p-7 flex flex-col justify-between hover:border-brass-400 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-md bg-brass-500/15 border border-brass-500/40 text-brass-400 font-mono text-xs font-semibold">
+                2014 – 2017
+              </span>
+              <span class="text-xs text-slate-400 font-medium">Zurich &amp; Zug, Switzerland</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white leading-snug">
+              Senior Legal Counsel
+            </h3>
+            <p class="text-xs uppercase tracking-wider text-brass-400 font-semibold mt-1 mb-4">
+              Alpine Digital Custody &amp; Fintech Initiatives
+            </p>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Advised pioneering Swiss blockchain foundations in Zug’s “Crypto Valley” and Zurich on decentralized token governance, Swiss FINMA regulatory classification, and institutional-grade digital asset custody structures.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-700/70 text-xs text-slate-400">
+            Focus: FINMA Classification, Token Governance &amp; Custody
+          </div>
+        </div>
+
+        <!-- 2017–2020 -->
+        <div data-era="europe" class="timeline-card rounded-2xl bg-navy-800/90 border border-slate-700/80 p-6 sm:p-7 flex flex-col justify-between hover:border-brass-400 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-md bg-brass-500/15 border border-brass-500/40 text-brass-400 font-mono text-xs font-semibold">
+                2017 – 2020
+              </span>
+              <span class="text-xs text-slate-400 font-medium">Frankfurt &amp; Berlin, Germany</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white leading-snug">
+              Visiting Cross-Border Regulatory Specialist
+            </h3>
+            <p class="text-xs uppercase tracking-wider text-brass-400 font-semibold mt-1 mb-4">
+              German Banking &amp; Financial Markets
+            </p>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Assisted European banking syndicates and BaFin-supervised institutions with crypto-asset custody licensing frameworks, electronic securities settlement, and cross-border regulatory harmonization between common-law and civil-law jurisdictions.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-700/70 text-xs text-slate-400">
+            Focus: BaFin Custody Licensing &amp; Digital Securities
+          </div>
+        </div>
+
+        <!-- 2020–2023 -->
+        <div data-era="europe" class="timeline-card rounded-2xl bg-navy-800/90 border border-slate-700/80 p-6 sm:p-7 flex flex-col justify-between hover:border-brass-400 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-md bg-brass-500/15 border border-brass-500/40 text-brass-400 font-mono text-xs font-semibold">
+                2020 – 2023
+              </span>
+              <span class="text-xs text-slate-400 font-medium">Brussels &amp; Luxembourg</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white leading-snug">
+              European Policy &amp; Compliance Advisor
+            </h3>
+            <p class="text-xs uppercase tracking-wider text-brass-400 font-semibold mt-1 mb-4">
+              EU Regulatory &amp; Industry Working Groups
+            </p>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Consulted with institutional working groups during the drafting and legislative implementation of the European Union’s landmark Markets in Crypto-Assets (MiCA) Regulation and the EU DLT Pilot Regime.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-700/70 text-xs text-slate-400">
+            Focus: EU MiCA Regulation &amp; DLT Pilot Regime
+          </div>
+        </div>
+
+        <!-- 2023–Present -->
+        <div data-era="europe" class="timeline-card rounded-2xl bg-gradient-to-br from-navy-800 to-navy-950 border border-brass-500/60 p-6 sm:p-7 flex flex-col justify-between shadow-gold-glow hover:border-brass-400 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <span class="px-3 py-1 rounded-md bg-brass-500 text-navy-900 font-mono text-xs font-bold">
+                2023 – PRESENT
+              </span>
+              <span class="text-xs text-brass-300 font-medium">London, Amsterdam &amp; Tallinn</span>
+            </div>
+            <h3 class="font-serif text-2xl font-bold text-white leading-snug">
+              Principal Specialist Counsel &amp; Arbitrator
+            </h3>
+            <p class="text-xs uppercase tracking-wider text-brass-400 font-semibold mt-1 mb-4">
+              International Digital Asset Chambers
+            </p>
+            <p class="text-slate-200 text-sm leading-relaxed">
+              Leads complex multi-jurisdictional crypto insolvency proceedings, high-value smart-contract litigation and arbitration, and sovereign digital-asset recovery mandates across the United Kingdom and continental Europe.
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-brass-500/30 text-xs text-brass-300">
+            Focus: Sovereign Asset Recovery, Crypto Insolvency &amp; Arbitration
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. ACADEMIC PEDIGREE, LANGUAGES & PUBLIC LIFE (2-COLUMN GRID)         -->
+  <!-- ===================================================================== -->
+  <section id="credentials" class="py-16 sm:py-24 bg-alabaster">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-14">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass-600 block mb-2">
+          IV. Pedigree, Languages &amp; Public Service
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-navy-900">
+          Academic Credentials &amp; Public Life
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+        
+        <!-- Left Column: Academic Pedigree & Jurisdictional Languages -->
+        <div class="space-y-8">
+          <!-- Academic & Bar Credentials Card -->
+          <div class="rounded-2xl bg-white p-7 sm:p-9 border border-slate-200 shadow-sm">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-10 h-10 rounded-lg bg-navy-900 text-brass-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900">
+                Academic &amp; Bar Credentials
+              </h3>
+            </div>
+
+            <ul class="space-y-5">
+              <li class="border-l-2 border-brass-500 pl-4">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="font-bold text-navy-900 text-base">Honourable Society of Lincoln’s Inn</h4>
+                  <span class="text-xs font-mono text-brass-600 font-semibold">Bar of England &amp; Wales</span>
+                </div>
+                <p class="text-sm text-slate-600 mt-1">Called to the Bar; Bar Vocational Course, Inns of Court School of Law, London.</p>
+              </li>
+
+              <li class="border-l-2 border-brass-500 pl-4">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="font-bold text-navy-900 text-base">Trinity College, University of Cambridge</h4>
+                  <span class="text-xs font-mono text-brass-600 font-semibold">2001 – 2004</span>
+                </div>
+                <p class="text-sm text-slate-600 mt-1">BA (Hons) in Jurisprudence — Graduated with <strong>Double First-Class Honours</strong>.</p>
+              </li>
+
+              <li class="border-l-2 border-brass-500 pl-4">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="font-bold text-navy-900 text-base">Royal Military Academy Sandhurst</h4>
+                  <span class="text-xs font-mono text-brass-600 font-semibold">2005</span>
+                </div>
+                <p class="text-sm text-slate-600 mt-1">Commissioning Course — <strong>Sword of Honour Nominee</strong> for academic and tactical leadership.</p>
+              </li>
+
+              <li class="border-l-2 border-slate-300 pl-4">
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h4 class="font-bold text-navy-900 text-base">Magdalen College School, Oxford</h4>
+                  <span class="text-xs font-mono text-slate-500">Secondary Education</span>
+                </div>
+                <p class="text-sm text-slate-600 mt-1">Distinction in Mathematics, Formal Logic, and Classical Rhetoric.</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Languages & Jurisdictional Fluency Card -->
+          <div class="rounded-2xl bg-navy-900 text-white p-7 sm:p-9 border border-brass-500/30 shadow-chambers">
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mb-2">
+              Languages &amp; Jurisdictional Fluency
+            </h3>
+            <p class="text-sm text-slate-300 mb-6">
+              Trusted legal intermediary bridging English Common Law advocacy and Continental Civil Law courts across Paris, Dublin, Luxembourg, and European financial hubs.
+            </p>
+
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="p-3.5 rounded-xl bg-navy-800 border border-brass-500/40 text-center">
+                <span class="block font-serif text-xl font-bold text-white">English</span>
+                <span class="block text-xs text-brass-400 mt-0.5 font-medium">Native</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-navy-800 border border-slate-700 text-center">
+                <span class="block font-serif text-xl font-bold text-white">French</span>
+                <span class="block text-xs text-brass-400 mt-0.5 font-medium">Fluent</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-navy-800 border border-slate-700 text-center">
+                <span class="block font-serif text-xl font-bold text-white">German</span>
+                <span class="block text-xs text-brass-400 mt-0.5 font-medium">Fluent</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-navy-800 border border-slate-700 text-center">
+                <span class="block font-serif text-xl font-bold text-white">Dutch</span>
+                <span class="block text-xs text-slate-300 mt-0.5 font-medium">Working</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Publications, Keynote Speaking & Personal Pursuits -->
+        <div class="space-y-8">
+          <!-- Publications & Speaking Card -->
+          <div class="rounded-2xl bg-white p-7 sm:p-9 border border-slate-200 shadow-sm">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-10 h-10 rounded-lg bg-navy-900 text-brass-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900">
+                Publications &amp; Keynote Speaking
+              </h3>
+            </div>
+
+            <div class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+              <p>
+                <strong class="text-navy-900">International Keynote Speaker:</strong> Frequent keynote speaker at premier financial regulatory summits in <strong>Zurich, London, Paris, and Tallinn</strong>, including the European Financial Regulatory Conference on cryptographic evidence and pan-European digital asset harmonization.
+              </p>
+              <p>
+                <strong class="text-navy-900">Peer-Reviewed Scholarship:</strong> Author of peer-reviewed monographs on digital asset conflict-of-laws, cryptographic evidentiary standards, and the intersection of national security with decentralized financial infrastructure.
+              </p>
+              <p>
+                <strong class="text-navy-900">Academic Appointments:</strong> Serves as a Visiting Guest Lecturer in Financial Technology Law at leading universities across the United Kingdom and continental Europe.
+              </p>
+            </div>
+          </div>
+
+          <!-- Personal Life & Veterans Philanthropy Card -->
+          <div class="rounded-2xl bg-white p-7 sm:p-9 border border-slate-200 shadow-sm">
+            <div class="flex items-center gap-3 mb-6">
+              <div class="w-10 h-10 rounded-lg bg-navy-900 text-brass-400 flex items-center justify-center">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6" />
+                </svg>
+              </div>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-navy-900">
+                English Roots &amp; Public Service
+              </h3>
+            </div>
+
+            <div class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+              <p>
+                Despite an active schedule across European capitals, Mr. Hall maintains deep ties to England, dividing his personal time between a townhouse near <strong>Lincoln’s Inn Fields in London</strong> and a restored stone cottage in the <strong>Oxfordshire Cotswolds</strong>.
+              </p>
+              <p>
+                An accomplished endurance runner and offshore sailor, he regularly competes in regattas across the <strong>English Channel</strong>. He remains a dedicated patron and mentor for veterans’ transition initiatives supporting former <strong>Royal Corps of Signals</strong> personnel entering cybersecurity and legal technology careers.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. CHAMBERS & DIRECT CONFIDENTIAL INQUIRY SECTION                    -->
+  <!-- ===================================================================== -->
+  <section id="inquiries" class="py-16 sm:py-24 bg-parchment border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        
+        <!-- Left Column: Chambers Jurisdictions & Protocol -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-brass-600 block mb-2">
+              V. Instructions &amp; Chambers
+            </span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy-900">
+              Instruct Counsel &amp; Chambers Locations
+            </h2>
+            <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+              Mr. Hall accepts instructions from instructing solicitors, sovereign authorities, institutional counsel, and arbitral institutions across the United Kingdom and European Union.
+            </p>
+          </div>
+
+          <div class="space-y-3.5">
+            <!-- London Chambers -->
+            <div class="p-4 rounded-xl bg-white border border-slate-200/90 shadow-sm">
+              <div class="flex items-center justify-between">
+                <h3 class="font-serif text-xl font-bold text-navy-900">London (Principal Chambers)</h3>
+                <span class="text-[11px] font-mono uppercase px-2 py-0.5 rounded bg-navy-900 text-brass-400">United Kingdom</span>
+              </div>
+              <p class="text-sm text-slate-600 mt-1">Lincoln’s Inn Fields, Holborn, London WC2A</p>
+            </div>
+
+            <!-- Zurich -->
+            <div class="p-4 rounded-xl bg-white border border-slate-200/90 shadow-sm">
+              <div class="flex items-center justify-between">
+                <h3 class="font-serif text-xl font-bold text-navy-900">Zurich</h3>
+                <span class="text-[11px] font-mono uppercase px-2 py-0.5 rounded bg-slate-100 text-navy-800">Switzerland</span>
+              </div>
+              <p class="text-sm text-slate-600 mt-1">Bahnhofstrasse Advisory Desk, 8001 Zürich</p>
+            </div>
+
+            <!-- Frankfurt -->
+            <div class="p-4 rounded-xl bg-white border border-slate-200/90 shadow-sm">
+              <div class="flex items-center justify-between">
+                <h3 class="font-serif text-xl font-bold text-navy-900">Frankfurt am Main</h3>
+                <span class="text-[11px] font-mono uppercase px-2 py-0.5 rounded bg-slate-100 text-navy-800">Germany</span>
+              </div>
+              <p class="text-sm text-slate-600 mt-1">Bankenviertel Financial District, 60311 Frankfurt</p>
+            </div>
+
+            <!-- Brussels -->
+            <div class="p-4 rounded-xl bg-white border border-slate-200/90 shadow-sm">
+              <div class="flex items-center justify-between">
+                <h3 class="font-serif text-xl font-bold text-navy-900">Brussels</h3>
+                <span class="text-[11px] font-mono uppercase px-2 py-0.5 rounded bg-slate-100 text-navy-800">Belgium</span>
+              </div>
+              <p class="text-sm text-slate-600 mt-1">European Quarter Policy &amp; Regulatory Liaison, 1040 Bruxelles</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Confidential Inquiry / Clerk Contact Form -->
+        <div class="lg:col-span-7">
+          <div class="rounded-2xl bg-navy-900 text-white p-7 sm:p-10 shadow-chambers border border-brass-500/35">
+            <div class="border-b border-slate-800 pb-5 mb-6">
+              <span class="text-xs font-semibold uppercase tracking-[0.2em] text-brass-400">
+                Confidential Clerk Dispatch
+              </span>
+              <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-1">
+                Submit a Consultation or Matter Inquiry
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-1">
+                All preliminary conflict checks and communications with the Senior Clerk are treated in strict professional confidence.
+              </p>
+            </div>
+
+            <!-- Interactive Form -->
+            <form id="inquiry-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="full-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Full Name &amp; Title <span class="text-brass-400">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="full-name"
+                    name="fullName"
+                    required
+                    placeholder="e.g., Dr. Elena Rostova, General Counsel"
+                    class="w-full px-4 py-3 rounded-lg bg-navy-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brass-500 focus:ring-1 focus:ring-brass-500 transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label for="organization" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Firm / Institution / Authority <span class="text-brass-400">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="organization"
+                    name="organization"
+                    required
+                    placeholder="e.g., Instructing Solicitors / Institution"
+                    class="w-full px-4 py-3 rounded-lg bg-navy-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brass-500 focus:ring-1 focus:ring-brass-500 transition-colors"
+                  />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Institutional Email <span class="text-brass-400">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required
+                    placeholder="name@institution.com"
+                    class="w-full px-4 py-3 rounded-lg bg-navy-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brass-500 focus:ring-1 focus:ring-brass-500 transition-colors"
+                  />
+                </div>
+
+                <div>
+                  <label for="matter-type" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                    Nature of Instruction <span class="text-brass-400">*</span>
+                  </label>
+                  <select
+                    id="matter-type"
+                    name="matterType"
+                    required
+                    class="w-full px-4 py-3 rounded-lg bg-navy-800 border border-slate-700 text-white text-sm focus:outline-none focus:border-brass-500 focus:ring-1 focus:ring-brass-500 transition-colors"
+                  >
+                    <option value="Asset Recovery & Injunctions">Asset Recovery &amp; Proprietary Injunctions</option>
+                    <option value="EU MiCA & Regulatory Advisory">EU MiCA &amp; Cross-Border Regulatory Advisory</option>
+                    <option value="Smart Contract Arbitration">Smart Contract Arbitration &amp; DAO Disputes</option>
+                    <option value="Speaking / Academic">Keynote Speaking / Academic Engagement</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="jurisdiction" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Primary Jurisdiction(s)
+                </label>
+                <input
+                  type="text"
+                  id="jurisdiction"
+                  name="jurisdiction"
+                  placeholder="e.g., England & Wales, Switzerland, Germany, EU"
+                  class="w-full px-4 py-3 rounded-lg bg-navy-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brass-500 focus:ring-1 focus:ring-brass-500 transition-colors"
+                />
+              </div>
+
+              <div>
+                <label for="summary" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">
+                  Brief Summary of Matter (Conflict Check) <span class="text-brass-400">*</span>
+                </label>
+                <textarea
+                  id="summary"
+                  name="summary"
+                  rows="4"
+                  required
+                  placeholder="Please provide a high-level overview of the dispute, regulatory mandate, or speaking engagement without transmitting privileged attachments..."
+                  class="w-full px-4 py-3 rounded-lg bg-navy-800 border border-slate-700 text-white placeholder-slate-400 text-sm focus:outline-none focus:border-brass-500 focus:ring-1 focus:ring-brass-500 transition-colors"
+                ></textarea>
+              </div>
+
+              <!-- Validation Error Banner (Hidden by default) -->
+              <div id="form-error" class="hidden p-3.5 rounded-lg bg-red-950/90 border border-red-500/60 text-red-200 text-xs sm:text-sm">
+                Please complete all required fields (Name, Institution, Valid Email, and Matter Summary) prior to transmission.
+              </div>
+
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                <span class="text-xs text-slate-400">
+                  Direct Clerk Desk: <span class="text-slate-200 font-medium">clerks@jackhall-chambers.co.uk</span>
+                </span>
+                <button
+                  type="submit"
+                  class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-brass-500 hover:bg-brass-400 text-navy-900 font-semibold text-sm sm:text-base transition-all shadow-lg cursor-pointer"
+                >
+                  <span>Transmit Confidential Inquiry</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </form>
+
+            <!-- Instant Interactive Confirmation Feedback Panel (Hidden until submission) -->
+            <div id="inquiry-confirmation" class="hidden space-y-5 py-4">
+              <div class="p-6 rounded-xl bg-navy-800 border border-brass-500/60 space-y-4">
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-full bg-brass-500 text-navy-900 flex items-center justify-center shrink-0">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-serif text-2xl font-bold text-white">Confidential Inquiry Logged</h4>
+                    <p class="text-xs text-brass-400 font-mono uppercase tracking-wider" id="confirmation-ref">
+                      Reference: JH-2026-8492
+                    </p>
+                  </div>
+                </div>
+
+                <p class="text-sm text-slate-200 leading-relaxed" id="confirmation-message">
+                  Thank you. Your confidential instructions have been logged with the Senior Clerk at Lincoln’s Inn Fields for preliminary conflict clearance.
+                </p>
+
+                <div class="p-3.5 rounded-lg bg-navy-900/90 border border-slate-700 text-xs text-slate-300 space-y-1">
+                  <div><span class="text-slate-400">Instructing Party:</span> <span id="conf-name" class="text-white font-medium"></span></div>
+                  <div><span class="text-slate-400">Matter Classification:</span> <span id="conf-matter" class="text-brass-400 font-medium"></span></div>
+                  <div><span class="text-slate-400">Expected Response Window:</span> <span class="text-white">Within 24 business hours (London / CET)</span></div>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-3 pt-1">
+                  <button
+                    type="button"
+                    id="copy-ref-btn"
+                    class="px-4 py-2 rounded-lg bg-navy-900 hover:bg-navy-950 text-brass-400 border border-brass-500/40 text-xs font-semibold transition-colors"
+                  >
+                    Copy Dossier Reference
+                  </button>
+                  <button
+                    type="button"
+                    id="new-inquiry-btn"
+                    class="px-4 py-2 rounded-lg bg-transparent hover:bg-navy-900 text-slate-300 text-xs font-medium underline underline-offset-4 transition-colors"
+                  >
+                    Submit Another Inquiry
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. FOOTER                                                             -->
+  <!-- ===================================================================== -->
+  <footer class="bg-navy-950 text-slate-400 border-t border-brass-500/20 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-slate-800/80">
+        <div>
+          <span class="font-serif text-2xl font-bold text-white tracking-wider uppercase">Jack Hall, Esq.</span>
+          <p class="text-xs text-brass-400 tracking-widest uppercase mt-1">
+            Member of the Honourable Society of Lincoln’s Inn • Barrister-at-Law (England &amp; Wales)
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-6 text-xs sm:text-sm">
+          <a href="#profile" class="hover:text-brass-400 transition-colors">Executive Profile</a>
+          <a href="#practice" class="hover:text-brass-400 transition-colors">Practice Areas</a>
+          <a href="#timeline" class="hover:text-brass-400 transition-colors">Career Chronology</a>
+          <a href="#credentials" class="hover:text-brass-400 transition-colors">Credentials</a>
+          <a href="#inquiries" class="hover:text-brass-400 transition-colors">Chambers</a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs leading-relaxed">
+        <p class="max-w-3xl text-slate-500">
+          Legal Notice: Jack Hall, Esq. is a self-employed Barrister regulated by the Bar Standards Board of England and Wales. The contents of this dossier and website are provided for informational purposes only and do not constitute formal legal advice or establish a barrister-client relationship prior to formal conflict clearance and acceptance of instructions.
+        </p>
+        <p class="text-slate-500 shrink-0">
+          &copy; <span id="current-year">2026</span> Jack Hall, Esq. All Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE JAVASCRIPT LOGIC                                          -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Dynamic Footer Year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // 2. Mobile Navigation Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function toggleMobileMenu(forceClose = false) {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (forceClose || !isHidden) {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        } else {
+          mobileMenu.classList.remove('hidden');
+          iconOpen.classList.add('hidden');
+          iconClose.classList.remove('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        }
+      }
+
+      if (mobileMenuBtn) {
+        mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+      }
+
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      // 3. Interactive Career Timeline Filtering
+      const filterButtons = document.querySelectorAll('.timeline-filter-btn');
+      const timelineCards = document.querySelectorAll('.timeline-card');
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const selectedEra = btn.getAttribute('data-filter');
+
+          // Update active pill styling
+          filterButtons.forEach(b => {
+            b.classList.remove('bg-brass-500', 'text-navy-900', 'font-semibold');
+            b.classList.add('bg-navy-800', 'text-slate-300', 'font-medium', 'border', 'border-slate-700');
+          });
+          btn.classList.remove('bg-navy-800', 'text-slate-300', 'font-medium', 'border', 'border-slate-700');
+          btn.classList.add('bg-brass-500', 'text-navy-900', 'font-semibold');
+
+          // Filter timeline cards smoothly
+          timelineCards.forEach(card => {
+            const cardEra = card.getAttribute('data-era');
+            if (selectedEra === 'all' || cardEra === selectedEra) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 4. Confidential Clerk Inquiry Form Submission & Instant Confirmation
+      const inquiryForm = document.getElementById('inquiry-form');
+      const formError = document.getElementById('form-error');
+      const confirmationPanel = document.getElementById('inquiry-confirmation');
+      const confRefEl = document.getElementById('confirmation-ref');
+      const confNameEl = document.getElementById('conf-name');
+      const confMatterEl = document.getElementById('conf-matter');
+      const copyRefBtn = document.getElementById('copy-ref-btn');
+      const newInquiryBtn = document.getElementById('new-inquiry-btn');
+
+      let generatedReference = '';
+
+      if (inquiryForm) {
+        inquiryForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const fullName = document.getElementById('full-name').value.trim();
+          const organization = document.getElementById('organization').value.trim();
+          const email = document.getElementById('email').value.trim();
+          const matterType = document.getElementById('matter-type').value;
+          const summary = document.getElementById('summary').value.trim();
+
+          const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+          if (!fullName || !organization || !emailValid || !summary) {
+            formError.classList.remove('hidden');
+            return;
+          }
+
+          formError.classList.add('hidden');
+
+          // Generate formal Chambers reference number
+          const randomDigits = Math.floor(1000 + Math.random() * 9000);
+          generatedReference = `JH-${new Date().getFullYear()}-${randomDigits}`;
+
+          confRefEl.textContent = `Reference: ${generatedReference}`;
+          confNameEl.textContent = `${fullName} (${organization})`;
+          confMatterEl.textContent = matterType;
+
+          inquiryForm.classList.add('hidden');
+          confirmationPanel.classList.remove('hidden');
+        });
+      }
+
+      if (copyRefBtn) {
+        copyRefBtn.addEventListener('click', () => {
+          try {
+            const tempInput = document.createElement('input');
+            tempInput.value = generatedReference;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const originalText = copyRefBtn.textContent;
+            copyRefBtn.textContent = 'Reference Copied';
+            setTimeout(() => {
+              copyRefBtn.textContent = originalText;
+            }, 2200);
+          } catch (err) {
+            copyRefBtn.textContent = generatedReference;
+          }
+        });
+      }
+
+      if (newInquiryBtn) {
+        newInquiryBtn.addEventListener('click', () => {
+          inquiryForm.reset();
+          confirmationPanel.classList.add('hidden');
+          inquiryForm.classList.remove('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
